@@ -47,6 +47,7 @@
 | Datasheet | [`YDP690TE001-V1.pdf`](./datasheets/YDP690TE001-V1.pdf) |
 | CAD file | [`YDP690TE001-V1.dwg`](./cad/YDP690TE001-V1.dwg) |
 | Adapter materials | [`未标题-1.png`](./adapter/%E6%9C%AA%E6%A0%87%E9%A2%98-1.png) |
+| Adapter materials | [`6.9寸LCD转接板.pdf`](./adapter/6.9%E5%AF%B8LCD%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
 
 ## Repository layout
 

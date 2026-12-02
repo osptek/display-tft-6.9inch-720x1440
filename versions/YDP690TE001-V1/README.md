@@ -47,6 +47,7 @@
 | 规格文档 | [`YDP690TE001-V1.pdf`](./datasheets/YDP690TE001-V1.pdf) |
 | CAD 图纸 | [`YDP690TE001-V1.dwg`](./cad/YDP690TE001-V1.dwg) |
 | 转接板资料 | [`未标题-1.png`](./adapter/%E6%9C%AA%E6%A0%87%E9%A2%98-1.png) |
+| 转接板资料 | [`6.9寸LCD转接板.pdf`](./adapter/6.9%E5%AF%B8LCD%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
 
 ## 仓库结构
 
