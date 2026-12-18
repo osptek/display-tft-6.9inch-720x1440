@@ -1,0 +1,40 @@
+menu "Example HW Init"
+
+    config EXAMPLE_LCD_FRAME_BUFFERS
+        int "Native LCD frame buffers"
+        range 2 3
+        default 3
+        help
+            Number of native MIPI-DSI frame buffers allocated by the ST7121P
+            panel driver. Three preserves the existing AUTO presenter profile.
+            Two selects DOUBLE_PARTIAL in the presenter as well as allocating
+            two driver buffers; changing only the driver count is insufficient.
+
+            Two saves one width * height * native-color-bytes buffer in PSRAM,
+            but can increase frame-buffer waits and tail latency. Keep three
+            when queue slack is more important than RAM. Validate panel output
+            under the application's workload before choosing two.
+
+    choice EXAMPLE_DISPLAY_ROTATION
+        prompt "Display rotation"
+        default EXAMPLE_DISPLAY_ROTATION_0
+        help
+            Panel-level rotation: the scene renders in its logical
+            orientation and rotates into the panel at present time.
+            90/270 need a scene whose resolution matches the transposed
+            panel (1440x720 for the 720x1440 panel); main/CMakeLists.txt
+            requires rotation 90/270 for scenes/industrial.json. ESP-GSP maps
+            the native touch samples through the same display rotation, so
+            touch and screen stay in sync.
+
+        config EXAMPLE_DISPLAY_ROTATION_0
+            bool "0"
+        config EXAMPLE_DISPLAY_ROTATION_90
+            bool "90"
+        config EXAMPLE_DISPLAY_ROTATION_180
+            bool "180"
+        config EXAMPLE_DISPLAY_ROTATION_270
+            bool "270"
+    endchoice
+
+endmenu

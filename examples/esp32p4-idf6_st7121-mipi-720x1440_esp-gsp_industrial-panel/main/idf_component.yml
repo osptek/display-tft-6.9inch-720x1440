@@ -1,0 +1,4 @@
+dependencies:
+  espressif/esp-gsp:
+    version: ==1.12.2
+  idf: '>=6.0'

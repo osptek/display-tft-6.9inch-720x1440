@@ -1,0 +1,14 @@
+dependencies:
+  espressif/esp_display_present:
+    public: true
+    version: ^1.1.2
+  espressif/esp_lcd_st7121:
+    version: ^1
+  espressif/esp_lcd_touch:
+    public: true
+    version: ^1
+  espressif/esp_lcd_touch_st7123:
+    version: ^1
+  idf: '>=6.0'
+description: ESP32-P4 MIPI-DSI ST7121P incell panel and ST7123 touch bring-up.
+version: 0.1.0

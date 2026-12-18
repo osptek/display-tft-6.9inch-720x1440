@@ -1,0 +1,18 @@
+# This file was generated using idf.py save-defconfig or menuconfig [D] key. It can be edited manually.
+# Espressif IoT Development Framework (ESP-IDF) 6.1.1 Project Minimal Configuration
+#
+# default:
+CONFIG_IDF_TARGET="esp32p4"
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_SPEED_250M=y
+CONFIG_SPIRAM_XIP_FROM_PSRAM=y
+CONFIG_CACHE_L2_CACHE_256KB=y
+CONFIG_CACHE_L2_CACHE_LINE_128B=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=20480
+CONFIG_ESP_TASK_WDT_INIT=n
+CONFIG_SPI_FLASH_SUPPORT_BOYA_CHIP=y
+# Landscape: logical 1440x720 scene rotated into the 720x1440 portrait panel.
+CONFIG_EXAMPLE_DISPLAY_ROTATION_90=y
